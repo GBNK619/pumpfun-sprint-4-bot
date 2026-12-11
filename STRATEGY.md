@@ -59,3 +59,7 @@ to bound the damage, and the entry filters only remove the most obviously
 bad setups (creator-loaded, already crowded, no real liquidity). No
 performance claim is made here; the dev-window grade is the only evidence,
 and the final window is different data.
+
+## Validation
+
+grade-local (process driver): 536 fills over 268 coins, 268 round trips, win rate 14.6%, max drawdown 0.043 SOL, guardrails met. Net PnL negative on the dev replay, below hold-cash; reported honestly, no tuning claims.
